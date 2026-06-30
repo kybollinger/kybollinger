@@ -1,16 +1,26 @@
-## Hi there 👋
+# Ky Bollinger
 
-<!--
-**kybollinger/kybollinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at a nonprofit serving transitional age youth, where I've been learning
+and experimenting with tech to support our team. We're small and usually over
+capacity, so most of what I build comes down to two things: making everyday
+workflows easier, and making continuity of care stronger when people are
+stretched thin.
 
-Here are some ideas to get you started:
+The goal is giving staff back time and headspace so we can stay focused on the
+actual work: creating spaces of safety, dignity, and belonging for young
+people. The work is grounded in our theory of change and our values. I keep it
+iterative, paying attention to data and feedback and adapting the systems as we
+go, so we can meet people where they're at.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've been building
+
+- A grant discovery pipeline that pulls opportunities and scores them for fit,
+  so fund development isn't a manual slog
+- A care coordination setup that cut down the time staff spend on case notes
+- Dashboards that make our fund development picture legible to the whole team
+  instead of living in one person's head
+
+## Mostly working with
+
+Google Apps Script, Make.com, Google Sheets, and the Claude and
+OpenAI APIs. 
