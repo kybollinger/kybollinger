@@ -8,9 +8,7 @@ stretched thin.
 
 The goal is giving staff back time and headspace so we can stay focused on the
 actual work: creating spaces of safety, dignity, and belonging for young
-people. The work is grounded in our theory of change and our values. I keep it
-iterative, paying attention to data and feedback and adapting the systems as we
-go, so we can meet people where they're at.
+people. I keep it iterative, paying attention to data and feedback and adapting the systems as we go, so we can meet people where they're at.
 
 
 
